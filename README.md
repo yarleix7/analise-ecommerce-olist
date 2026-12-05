@@ -17,13 +17,13 @@ Através da análise de dados, foram investigados indicadores comerciais e opera
 - Investigar diferenças geográficas e temporais nas vendas.
 - Avaliar a relação entre a localização dos vendedores e a ocorrência de atrasos nas entregas.
 
-## Ferramentas e tecnologias
+## 🛠️ Tecnologias utilizadas
 
-- **Python:** linguagem utilizada para desenvolver a análise.
-- **Pandas:** limpeza, transformação, agrupamento e análise dos dados.
-- **Matplotlib:** construção de visualizações.
-- **Seaborn:** criação de gráficos estatísticos e comparativos.
-- **Jupyter Notebook:** ambiente de desenvolvimento e documentação da análise.
+- **Python** — linguagem utilizada no desenvolvimento da análise.
+- **Jupyter Notebook** — ambiente utilizado para executar e documentar o projeto.
+- **Pandas** — manipulação, limpeza e análise dos dados.
+- **Matplotlib** — criação de visualizações.
+- **Seaborn** — construção de gráficos estatísticos.
 
 ## Etapas do projeto
 
